@@ -4,6 +4,7 @@ Run it with:  python -m streamlit run app.py
 """
 
 from datetime import datetime
+from pathlib import Path
 
 import httpx
 import pandas as pd
@@ -26,6 +27,7 @@ from prompts import (
 # This one is not on Google's list of models that do.
 MODEL = "gemini-3.1-flash-lite"
 
+FAVICON = Path(__file__).parent / "assets" / "favicon.png"
 RETURN_GOAL = "Return after an injury"
 
 
@@ -380,7 +382,7 @@ def add_to_log(name, profile, extra, temperature, top_p, outcome, check_note):
 # ---------- The page ----------
 
 def main():
-    st.set_page_config(page_title="CoachBot AI", page_icon=":material/sports:")
+    st.set_page_config(page_title="CoachBot AI", page_icon=str(FAVICON))
     st.session_state.setdefault("log", [])
     keep_choices()
     st.session_state.setdefault("sport", "Football")

@@ -323,7 +323,7 @@ These tests use a stand-in for Gemini, so they run without an API key.
 * **Colour-Coded Features:** Blue for training, green for protection, purple for thinking and orange for fuel.
 * **Typography:** **Saira** for headings and **Poppins** for normal text.
 * **Readable Contrast:** White text on the header, tile and panel colours has a contrast ratio of about `7:1` or better.
-* **Outline Icons:** Simple line icons instead of emojis inside the app.
+* **Outline Icons & Favicon:** Simple line icons instead of emojis inside the app, and a navy coach's whistle as the browser-tab icon.
 * **Responsive Mobile Layout:** CSS media queries (`max-width: 900px` and `640px`) rearrange the tiles, cards and spacing for smaller screens.
 
 ---
@@ -379,6 +379,7 @@ These tests use a stand-in for Gemini, so they run without an API key.
 ├── validate.py            Temperature and top-p experiment
 ├── prompt_changes.md      Every prompt version, problem and result
 ├── requirements.txt       Python packages
+├── assets/                The app's favicon
 ├── evidence/              Screenshots, sample PDF and validation answers
 ├── tests/                 Automated tests
 └── .streamlit/            Theme and an example secrets file

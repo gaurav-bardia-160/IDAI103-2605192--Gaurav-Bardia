@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="navy" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3A66B8"/><stop offset="1" stop-color="#122C63"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#navy)"/>
+  <!-- whistle: mouthpiece, round body, and the hole -->
+  <path d="M24 23H55V35H40A16 16 0 1 1 24 23Z" fill="#fff" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="24" cy="39" r="7" fill="#17356F"/>
+  <!-- sound lines -->
+  <path d="M24 15V8M13 17L9 11M35 17L39 11" stroke="#9CD0FF" stroke-width="4" stroke-linecap="round"/>
+</svg>
