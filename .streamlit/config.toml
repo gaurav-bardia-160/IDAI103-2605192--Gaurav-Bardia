@@ -1,0 +1,15 @@
+[theme]
+base = "dark"
+primaryColor = "#6DB6FF"
+backgroundColor = "#15181C"
+secondaryBackgroundColor = "#262B31"
+textColor = "#F2F4F6"
+borderColor = "#69727D"
+font = "Poppins:https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap, sans-serif"
+baseFontWeight = 500
+headingFont = "Saira:https://fonts.googleapis.com/css2?family=Saira:wght@600;700&display=swap, sans-serif"
+headingFontWeights = 700
+baseRadius = "12px"
+
+[client]
+toolbarMode = "minimal"
