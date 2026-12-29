@@ -1,11 +1,12 @@
 # 🏅 CoachBot AI: Smart Fitness Assistant
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://idai103-2605192--gaurav-bardia-gb.streamlit.app/)
 [![Python](https://img.shields.io/badge/Python-3.11+-3B82F6?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Streamlit](https://img.shields.io/badge/Streamlit-Framework-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://streamlit.io/)
 [![Gemini](https://img.shields.io/badge/Gemini-3.1_Flash--Lite-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://ai.google.dev/gemini-api/docs/models)
 [![GitHub](https://img.shields.io/badge/GitHub-CoachBot--AI-22C55E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gaurav-bardia-160/IDAI103-2605192--Gaurav-Bardia)
 
-> **🌐 Live Web Application:** the Streamlit Cloud link will be added here after deployment.
+> **🌐 Live Web Application:** [**Click Here to Launch CoachBot AI on Streamlit Cloud**](https://idai103-2605192--gaurav-bardia-gb.streamlit.app/)
 
 ---
 
@@ -242,7 +243,7 @@ The studies below were found through PubMed, and the model information comes fro
 | **3. Prompt engineering** | Wrote ten prompts plus safety, injury, diet and place rules | ✅ |
 | **4. Output formatting and reasoning** | Used structured output with a reason for every step, shown as cards and as a PDF | ✅ |
 | **5. Validation and optimization** | Tested seven prompt versions, compared settings, and added the automatic checker | ✅ |
-| **6. Deployment** | Code and README are on GitHub. Streamlit Cloud is the next step | ⏳ |
+| **6. Deployment** | Code and README are on GitHub, and the [live app](https://idai103-2605192--gaurav-bardia-gb.streamlit.app/) runs on Streamlit Cloud | ✅ |
 
 ---
 
@@ -297,6 +298,18 @@ The same 16-year-old field hockey midfielder with a recovering hip was run **thr
 | `tests/sweep.py` | Every goal, diet, intensity, food choice and age limit | **19 / 19** |
 
 These tests use a stand-in for Gemini, so they run without an API key.
+
+### Live App Check
+The deployed app was tested in Microsoft Edge at desktop and phone sizes on 29 December 2026.
+
+| Check | Result |
+| :--- | :--- |
+| Page and favicon load | Loaded in 13 seconds with no errors |
+| `Tactical coaching`, basketball point guard | Plan with 6 steps in about 6 seconds |
+| `Hydration plan`, cricket batter | Plan with 7 steps in about 3 seconds |
+| `Return after an injury` with no injured area | Stopped, with a message asking for the area |
+| **Download plan (PDF)** | Downloaded a valid PDF |
+| Phone-size layout | Fits the screen with no sideways scrolling |
 
 ### Error Handling
 
@@ -418,7 +431,7 @@ python validate.py            # full comparison, 24 requests
    ```toml
    GEMINI_API_KEY = "replace-with-your-key"
    ```
-3. Open the public link on a computer and a phone, and request a plan on each.
+3. Open the public link ([this app's link](https://idai103-2605192--gaurav-bardia-gb.streamlit.app/)) on a computer and a phone, and request a plan on each.
 
 ---
 
